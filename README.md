@@ -7,3 +7,28 @@ dry run:
 
 run:
 `stow <package name>`
+
+
+for brew:
+`brew bundle install --file Brewfile`
+
+
+for zsh
+
+plugin manager using antidote
+
+check antidote list
+
+`antidote list`
+
+
+update antidote plugins
+
+`antidote update`
+
+compinit caching `~/.cache/zsh/zcompdump`
+
+rebuild cache force
+
+`run-compinit -f`
+

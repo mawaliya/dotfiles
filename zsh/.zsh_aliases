@@ -7,3 +7,4 @@ alias glo='git log --oneline | fzf --preview "git show --color=always {1}"'
 
 alias vi='nvim'
 alias v='nvim'
+alias cat='bat --paging=never'
