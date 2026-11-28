@@ -3,15 +3,16 @@
 # Must load after compinit and FZF shell integration.
 Aloxaf/fzf-tab
 
-
 # ── Autosuggestions ────────────────────────────────────────────────────────
-
 # Intelligent autosuggestions.
 UtsavMandal2022/zsh-sage
 
+# oh-my-zsh plugins
+ohmyzsh/ohmyzsh path:plugins/git
+ohmyzsh/ohmyzsh path:plugins/tmux
+
 
 # ── Syntax highlighting ───────────────────────────────────────────────────
-
 # Must be the last plugin sourced.
-zsh-users/zsh-syntax-highlighting
+zsh-users/zsh-syntax-highlighting kind:defer
 
