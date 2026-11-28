@@ -1,0 +1,17 @@
+# ── Completion ────────────────────────────────────────────────────────────
+
+# Must load after compinit and FZF shell integration.
+Aloxaf/fzf-tab
+
+
+# ── Autosuggestions ────────────────────────────────────────────────────────
+
+# Intelligent autosuggestions.
+UtsavMandal2022/zsh-sage
+
+
+# ── Syntax highlighting ───────────────────────────────────────────────────
+
+# Must be the last plugin sourced.
+zsh-users/zsh-syntax-highlighting
+

@@ -1,0 +1,8 @@
+# ── Completion bootstrap ──────────────────────────────────────────────────
+
+# Initialise Zsh completions through ez-compinit.
+mattmc3/ez-compinit
+
+# Add additional completion providers here, BEFORE run-compinit.
+zsh-users/zsh-completions kind:fpath path:src
+
