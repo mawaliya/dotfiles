@@ -52,6 +52,12 @@ if (( $+commands[zoxide] )); then
 fi
 
 
+# ──  fnm   ─────────────────────────────────────────────────────────────────
+if (( $+commands[fnm] )); then
+  eval "$(fnm env --use-on-cd --shell zsh)"
+fi
+
+
 # ── Aliases ────────────────────────────────────────────────────────────────
 [[ -r "$HOME/.zsh_aliases" ]] && source "$HOME/.zsh_aliases"
 
