@@ -77,3 +77,6 @@ bindkey -M viins '^[f' sage-accept-word
 
 # ── End of configuration ──────────────────────────────────────────────────
 
+# Golang overwride default go install path
+export GOPATH="$HOME/.local/share/go"
+export PATH="$PATH:$GOPATH/bin"
