@@ -1,6 +1,6 @@
-alias ls='eza --git --icons=always -I "Library|.Trash|.localized|.DS_Store"'
-alias ll='eza -lSa --git --icons=always -I "Library|.Trash|.localized|.DS_Store"'
-alias lt='eza -laTh --level=2 --git --icons=always -I "Library|.Trash|.localized|.DS_Store|.git"'
+alias ls='eza --git --icons=always -I "Library|.Trash|.localized|.DS_Store|.git|.venv|node_modules"'
+alias ll='eza -lSa --git --icons=always -I "Library|.Trash|.localized|.DS_Store|.git|.venv|node_modules"'
+alias lt='eza -laTh --level=2 --git --icons=always -I "Library|.Trash|.localized|.DS_Store|.git|.venv|node_modules"'
 
 # Browse commits with full diff in preview
 alias glo='git log --oneline | fzf --preview "git show --color=always {1}"'
