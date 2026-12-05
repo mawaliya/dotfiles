@@ -20,6 +20,8 @@ brew "git"
 brew "git-delta"
 # Render markdown on the CLI
 brew "glow"
+# Open source programming language to build simple/reliable/efficient software
+brew "go"
 # Simple terminal UI for git commands
 brew "lazygit"
 # Deep clean and optimize your Mac
@@ -42,5 +44,11 @@ brew "tmux"
 brew "uv"
 # Shell extension to navigate your filesystem faster
 brew "zoxide"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Clipboard manager
+cask "maccy"
+# Move and resize windows using keyboard shortcuts or snap areas
+cask "rectangle"
