@@ -50,5 +50,7 @@ cask "font-hack-nerd-font"
 cask "font-jetbrains-mono-nerd-font"
 # Clipboard manager
 cask "maccy"
+# Replacement for Docker Desktop
+cask "orbstack"
 # Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
