@@ -6,6 +6,8 @@ setopt SHARE_HISTORY HIST_IGNORE_ALL_DUPS HIST_IGNORE_SPACE
 # ── Editor ────────────────────────────────────────────────────────────────
 export EDITOR=nvim
 export VISUAL=nvim
+# Enable vi mode
+bindkey -v
 
 # ── Completion styles ─────────────────────────────────────────────────────
 # Configure completion BEFORE compinit.
