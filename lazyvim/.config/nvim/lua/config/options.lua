@@ -9,3 +9,7 @@ vim.o.shiftwidth = 4
 vim.o.softtabstop = 4
 vim.o.expandtab = true
 vim.opt.winbar = "%=%m %f"
+
+-- NEW LUA LAZY VIM 16.XX
+vim.g.lazyvim_lua_lsp = "emmylua_ls"
+
